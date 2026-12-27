@@ -1,0 +1,25 @@
+semen|Semen Gresik 40kg|Semen portland komposit serbaguna untuk konstruksi umum|58000
+semen|Semen Tiga Roda 50kg|Semen perekat bangunan berkualitas tinggi untuk dak dan pondasi|72000
+semen|Semen Padang 40kg|Semen kuat tekan tinggi tahan retak untuk dinding dan lantai|57000
+semen|MU-380 Perekat Bata Ringan 40kg|Semen mortar instan khusus pemasangan bata ringan hebel|89000
+semen|Semen Putih Tiga Roda 40kg|Semen putih untuk finishing acian, nat keramik, dan dekorasi|125000
+cat|Cat Dulux Catylac Putih 5kg|Cat tembok interior anti pudar dengan hasil akhir matte halus|145000
+cat|Cat Nippolac Weatherbond 2.5L|Cat eksterior tahan cuaca ekstrem dan anti jamur|195000
+cat|Cat Avian Kayu dan Besi 1kg|Cat kilap cepat kering untuk permukaan kayu dan pagar besi|75000
+cat|No Drop Pelapis Anti Bocor 4kg|Cat pelapis elastis kedap air untuk dinding luar dan dak beton|210000
+cat|Cat Dasar Alkali Sealer 2.5L|Primer pelapis dinding baru agar cat utama lebih menempel rata|115000
+keramik|Keramik Roman Putih Polos 40x40|Keramik lantai permukaan glossy cocok untuk ruang tamu dan tidur|78000
+keramik|Granit Tile Valentino 60x60|Granit motif marmer krem dengan tepi cutting presisi tinggi|165000
+keramik|Keramik Asia Tile Anti Slip 25x25|Keramik tekstur kasar khusus lantai kamar mandi agar tidak licin|68000
+keramik|Keramik Dinding Mulia 25x40|Keramik motif batu alam untuk dinding dapur dan teras|72000
+keramik|Keramik Teras Kasar 40x40|Keramik outdoor tahan beban dan cuaca untuk garasi atau carport|82000
+sanitasi|Kloset Duduk Toto CW421J|Kloset duduk dual flush hemat air warna putih lengkap dengan tutup|1450000
+sanitasi|Wastafel Gantung American Standard|Wastafel keramik minimalis ukuran sedang sudah termasuk braket dinding|485000
+sanitasi|Kran Air Stainless Onda 1/2 inch|Kran tembok bahan stainless steel anti karat untuk taman dan kamar mandi|65000
+sanitasi|Shower Set Tanam Minimalis|Satu set hand shower dan selang fleksibel 1.5 meter finishing chrome|185000
+sanitasi|Floor Drain Saringan Got 10x10|Saringan saluran pembuangan kamar mandi anti bau dan anti kecoa|55000
+elektronik|Lampu LED Philips 12 Watt|Lampu LED hemat energi warna putih terang tahan hingga 15000 jam|42000
+elektronik|Kabel Listrik Eterna NYM 3x1.5mm|Kabel tembaga isi tiga panjang 10 meter berstandar SNI|115000
+elektronik|Saklar Tunggal Broco Galleo|Saklar dinding warna putih krem dengan desain modern dan tahan panas|22000
+elektronik|Stop Kontak 4 Lubang + Kabel 3m|Colokan listrik terminal kuningan dengan saklar on off lampu indikator|68000
+elektronik|MCB Schneider Domae 10A|Pemutus arus listrik otomatis untuk pengaman instalasi rumah tangga|79000
